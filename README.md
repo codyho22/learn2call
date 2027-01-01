@@ -3,7 +3,6 @@
 A customer-service agent for an online store, built on a small open model, and an
 experiment to measure whether fine-tuning that model makes the agent better.
 
-> **Status: early.** The plan is agreed, but the agent is not built yet.
 
 ## What it will do
 
@@ -14,15 +13,6 @@ database. **Code, not the model, makes sure nothing changes until the customer s
 The full plan, including how the agent works and how it will be tested, is in
 [docs/SPEC.md](docs/SPEC.md).
 
-## Progress
-
-| Phase | Goal | Status |
-|---|---|---|
-| 0. Clean start | Archive the old code and set up the new project | In progress |
-| 1. Working agent | Complete a real exchange in the terminal | Not started |
-| 2. Measure it | Score the agent on benchmark tasks | Not started |
-| 3. Fine-tune | Compare the model before and after training | Not started |
-| 4. Demo | Chat app and video | Not started |
 
 ## What's in the repo
 
