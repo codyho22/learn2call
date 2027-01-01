@@ -18,6 +18,7 @@ The full plan, including how the agent works and how it will be tested, is in
 
 ```
 src/learn2call/ the agent
+scripts/        one-time setup
 tests/          automatic tests
 docs/SPEC.md    the plan
 archive/        the first version: a Phi-2 tool-call training pipeline, no longer maintained
@@ -25,10 +26,11 @@ archive/        the first version: a Phi-2 tool-call training pipeline, no longe
 
 ## Running the tests
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run this from the
-repo folder. The first run downloads the right Python version and everything the project needs.
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run these from the
+repo folder. The first command downloads the fake store and is needed only once.
 
 ```bash
+uv run --no-project scripts/get_store.py
 uv run pytest
 ```
 
