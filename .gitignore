@@ -11,12 +11,12 @@ build/
 venv/
 ENV/
 
-# Data files (too large for git)
-data/raw/
-data/processed/
+# Data files (too large for git, and not ours to share)
+/data/
+/archive/data/
 
 # Model checkpoints and outputs
-experiments/runs/
+/archive/experiments/runs/
 *.pt
 *.pth
 *.bin

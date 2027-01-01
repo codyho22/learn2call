@@ -1,7 +1,7 @@
 # Training Guide
 
 ## Overview
-The pipeline trains an LLM to emit tool calls in three stages: supervised fine-tuning (SFT), RL refinement with GRPO + LoRA, and evaluation. All commands run from the repo root.
+The pipeline trains an LLM to emit tool calls in three stages: supervised fine-tuning (SFT), RL refinement with GRPO + LoRA, and evaluation. All commands run from the `archive/` folder.
 
 ## Prerequisites
 
