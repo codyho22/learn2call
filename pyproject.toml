@@ -1,0 +1,20 @@
+[project]
+name = "learn2call"
+version = "0.1.0"
+description = "A retail customer-service agent built on a small open model"
+readme = "README.md"
+# tau2-bench, which provides the store, supports only these Python versions.
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+# Tools for working on the project. The agent itself does not need them.
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+# Without this, pytest would also collect the old pipeline's tests in archive/.
+testpaths = ["tests"]

@@ -1,7 +1,5 @@
 # learn2call: project spec
 
-**Status:** proposed. Merging the pull request that adds this file approves it. No code
-changes start before then.  
 **Last updated:** 2027-01-01
 
 ## 1. What we are building

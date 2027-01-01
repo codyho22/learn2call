@@ -1,0 +1,27 @@
+name: Tests
+
+# Run on every pull request, and again when it is merged into main.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# The tests only need to read the code.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # Development happens on Windows and training will run on Linux, so test both.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      # Pinned to exact commits, so a changed tag cannot swap in different code.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      # --locked fails if uv.lock does not match pyproject.toml.
+      - run: uv run --locked pytest
