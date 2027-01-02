@@ -23,7 +23,9 @@ Keep it informative and super short: under 150 words. Use this order, and no oth
 3. `## Decisions worth knowing`: optional. Include it only for something important that a
    reviewer could miss. Most pull requests should not have it.
 4. `## How it was checked`: what was run, and the result. Say what was not tested.
-5. `## What this does not do`: one or two lines.
+5. `## What this does not do`: one or two lines. Name what you mean, such as "the skill" or
+   "this PR", instead of "it". Example: "The skill never merges the PR itself, and this PR
+   does not change the agent's code."
 
 Write in plain English. Add no signature, co-author or "generated with" lines, here or in
 commits.
