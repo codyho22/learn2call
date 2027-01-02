@@ -18,6 +18,9 @@ ENV/
 /data/
 /archive/data/
 
+# The downloaded store. See scripts/get_store.py.
+/external/
+
 # Model checkpoints and outputs
 /archive/experiments/runs/
 *.pt

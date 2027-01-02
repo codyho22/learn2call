@@ -5,7 +5,11 @@ description = "A retail customer-service agent built on a small open model"
 readme = "README.md"
 # tau2-bench, which provides the store, supports only these Python versions.
 requires-python = ">=3.12,<3.14"
-dependencies = []
+dependencies = ["tau2"]
+
+# The store. scripts/get_store.py downloads it to this folder.
+[tool.uv.sources]
+tau2 = { path = "external/tau2-bench", editable = true }
 
 # Tools for working on the project. The agent itself does not need them.
 [dependency-groups]
