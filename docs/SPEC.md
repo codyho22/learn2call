@@ -40,7 +40,6 @@ the model underneath it.
 | Framework / interface | LangGraph / Streamlit |
 | Model | Qwen3.5-9B (Apache 2.0), replacing Phi-2. It is the newest Qwen model small enough for our budget, and hosted APIs offer it |
 | GPU | One rented 48 GB card on RunPod: RTX A6000, or A40 if none is free. The timed test in PR 15 confirms it |
-| Who writes the code | Claude writes it. The agent loop and confirmation step get the most explanation |
 | Way of working | Small, documented PRs. No deadline |
 | Budget | Aim for about $15 in total. Never above $20 |
 | If fine-tuning does not help | Publish that result anyway |
@@ -48,7 +47,6 @@ the model underneath it.
 | Old code | The whole Phi-2 and RL pipeline moves to `archive/`, because the RL files import the rest |
 | Confirmation step | Strict: every change needs its own yes. Revisit with the PR 11 measurements |
 | License | None for now |
-| Claude skills | Cody writes them, with Claude's guidance |
 
 ## 3. What we checked first
 
@@ -257,11 +255,11 @@ training fixes, we change the plan instead of spending the GPU money.
 ## 8. Learning to build Claude skills
 
 A skill is a folder holding a `SKILL.md` file of instructions. We do each job by hand
-first, then Cody turns it into a skill with Claude's guidance. Each skill is its own small PR.
+first, then turn it into a skill. Each skill is its own small PR.
 
 | Skill | What it does | When |
 |---|---|---|
-| `/pr-check` | Checks a branch before a PR: size, tests, docs, one idea | After PR 4 |
+| `/open-pr` | Runs the tests, then opens a PR in our short format | After PR 4 |
 | `/preflight` | Checks before paying for a GPU: config, data, tokens, estimated cost | Before PR 15 |
 | `/eval-report` | Compares two benchmark runs and writes the summary | After PR 15 |
 
